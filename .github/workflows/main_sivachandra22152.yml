@@ -73,4 +73,6 @@ jobs:
         with:
           app-name: 'sivachandra22152'
           slot-name: 'Production'
+          package: .
+
           
